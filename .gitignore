@@ -1,0 +1,29 @@
+# Android / CMake build output
+.cxx/
+build/
+*.o
+*.so
+*.a
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+asr_env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor folders
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Test audio and scratch recordings
+*.ogg
+*.wav
+*.mp3
+*.m4a

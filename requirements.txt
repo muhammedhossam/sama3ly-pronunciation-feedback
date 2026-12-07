@@ -1,0 +1,11 @@
+flask
+flask-cors
+numpy
+torch
+torchaudio
+transformers
+openai-whisper
+ortools
+dtwalign
+eng-to-ipa
+librosa
