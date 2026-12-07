@@ -63,8 +63,6 @@ What is in it:
 - A scripted reading screen that scores one sentence at a time, a free-speech screen, an assessment and level-up flow, progress views and a profile screen.
 - Recording through `flutter_sound` and `speech_to_text`, playback through `audioplayers`.
 
-`untitled folder/` is an earlier working copy of the same `lib/` tree, kept as it was found, with five screenshots from development. It is not part of the build; `sam3ly/` is the app.
-
 ### Running the app
 
 ```bash
@@ -92,7 +90,6 @@ Two things are not in the repository because they are machine and team specific:
 | `sam3ly/assets/` | Word, sentence and paragraph banks and images the app loads |
 | `sam3ly/pubspec.yaml` | App dependencies and the asset folders it declares |
 | `sam3ly/android/`, `ios/`, `web/`, `linux/`, `macos/`, `windows/` | Flutter platform runners |
-| `untitled folder/` | Earlier working copy of the app's `lib/` and development screenshots |
 | `*.txt`, `*.csv` at the root | Vocabulary and phrase banks used for scripted reading |
 
 ## Known limitations
@@ -100,7 +97,7 @@ Two things are not in the repository because they are machine and team specific:
 - No tests, and no evaluation results: the repository contains no WER, accuracy or latency benchmark.
 - Development server only (`debug=True`), a single hardcoded temporary file, and CORS open to all origins.
 - The free-speech call in `sam3ly/lib/Helpers/Model_Api.dart` points at an expired ngrok tunnel, so it has to be repointed at your own service before that screen works.
-- Text to speech keys are hardcoded in `sam3ly/lib/screens/Assessment.dart`, `LevelUp.dart` and `Real_Practice.dart`, and in the commented-out widget `untitled folder/lib/Widgets/PracticeTopic.dart`. They belong in configuration, and they should be rotated.
+- Text to speech keys are hardcoded in `sam3ly/lib/screens/Assessment.dart`, `LevelUp.dart` and `Real_Practice.dart`. They belong in configuration, and they should be rotated.
 - Release builds are signed with the debug key (`signingConfig = signingConfigs.debug`), so the app is not ready to publish as it stands.
 
 ## Borrowed code and what the team built
