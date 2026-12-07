@@ -18,7 +18,7 @@ asr_env/
 
 # IDE and editor folders
 .idea/
-.vscode/
+/.vscode/
 *.iml
 .DS_Store
 
@@ -27,3 +27,20 @@ asr_env/
 *.wav
 *.mp3
 *.m4a
+
+# Flutter / Dart build output and generated files
+.dart_tool/
+.pub-cache/
+.pub/
+**/doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+app.*.symbols
+app.*.map.json
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/.last_build_id
+**/android/local.properties
+**/android/.gradle/
+**/google-services.json
+**/GoogleService-Info.plist
